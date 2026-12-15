@@ -70,12 +70,6 @@ public class EmployeeController {
         );
         return ResponseEntity.ok(response);
     }
-//    @DeleteMapping("/{id}")
-//    public void delete(@PathVariable Long id)
-//    {
-//        service.delete(id);
-//        ResponseEntity.noContent().build();
-//    }
 
 
     @DeleteMapping("/{id}")
