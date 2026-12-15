@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Employee Management</h1>
+
+    <!-- Status Message Banner -->
+    <div id="message" class="message"></div>
+
+    <!-- Create / Update Form -->
+    <div class="card">
+        <h2 id="form-title">Add New Employee</h2>
+        <form id="employee-form">
+            <label for="emp-id">Employee ID</label>
+            <input type="number" id="emp-id" placeholder="Enter numeric ID (e.g., 101)" required>
+
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter employee name" required>
+
+            <label for="department">Department</label>
+            <input type="text" id="department" placeholder="Enter department" required>
+
+            <div class="btn-group">
+                <button type="submit" id="submit-btn">Save Employee</button>
+                <button type="button" id="cancel-btn" class="secondary hidden" onclick="resetForm()">Cancel</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Employee List Table -->
+    <div class="card">
+        <h2>Employee List</h2>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="employee-table-body">
+            <!-- Rows loaded via JavaScript -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
